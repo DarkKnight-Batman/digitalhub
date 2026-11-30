@@ -1,0 +1,9 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    {
+      "source": "/((?!data/|build/|images/|favicon).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
